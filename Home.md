@@ -1,2 +1,2 @@
-Welcome to the sample wiki!
-# name
+|sno|name|phone no|
+|---|----|---------|
